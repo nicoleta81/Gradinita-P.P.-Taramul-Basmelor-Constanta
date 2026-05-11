@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grădinița Tărâmul Basmelor</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background: linear-gradient(to bottom, #ffe4ec, #fff9d6, #dfefff);
+      color:#333;
+    }
+
+    header{
+      background: linear-gradient(to right,#ff7eb3,#b67bff,#6ea8ff);
+      color:white;
+      text-align:center;
+      padding:80px 20px;
+    }
+
+    header h1{
+      font-size:50px;
+      margin-bottom:20px;
+    }
+
+    header p{
+      font-size:22px;
+      max-width:700px;
+      margin:auto;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:30px;
+      padding:15px 35px;
+      background:white;
+      color:#ff4f9a;
+      text-decoration:none;
+      border-radius:40px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      transform:scale(1.05);
+    }
+
+    section{
+      padding:70px 20px;
+    }
+
+    .container{
+      max-width:1200px;
+      margin:auto;
+    }
+
+    .about{
+      display:flex;
+      gap:40px;
+      align-items:center;
+      flex-wrap:wrap;
+    }
+
+    .about img{
+      width:100%;
+      max-width:500px;
+      border-radius:30px;
+      box-shadow:0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    .about-text{
+      flex:1;
+    }
+
+    .about-text h2{
+      color:#ff4f9a;
+      margin-bottom:20px;
+      font-size:40px;
+    }
+
+    .about-text p{
+      font-size:20px;
+      line-height:1.7;
+      margin-bottom:15px;
+    }
+
+    .activities{
+      background:white;
+      text-align:center;
+    }
+
+    .activities h2{
+      color:#9b5cff;
+      margin-bottom:50px;
+      font-size:40px;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:30px;
+    }
+
+    .card{
+      background:linear-gradient(to bottom,#fff0a6,#ffd6ea);
+      padding:30px;
+      border-radius:30px;
+      box-shadow:0 8px 20px rgba(0,0,0,0.15);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:scale(1.05);
+    }
+
+    .card h3{
+      color:#ff4f9a;
+      margin-bottom:15px;
+      font-size:28px;
+    }
+
+    .card p{
+      font-size:18px;
+      line-height:1.6;
+    }
+
+    .gallery h2{
+      text-align:center;
+      color:#4b8dff;
+      margin-bottom:50px;
+      font-size:40px;
+    }
+
+    .gallery-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:20px;
+    }
+
+    .gallery-grid img{
+      width:100%;
+      height:300px;
+      object-fit:cover;
+      border-radius:30px;
+      box-shadow:0 8px 20px rgba(0,0,0,0.15);
+      transition:0.3s;
+    }
+
+    .gallery-grid img:hover{
+      transform:scale(1.03);
+    }
+
+    .contact{
+      background:linear-gradient(to right,#b67bff,#ff7eb3);
+      color:white;
+      text-align:center;
+    }
+
+    .contact h2{
+      font-size:40px;
+      margin-bottom:30px;
+    }
+
+    .contact p{
+      font-size:22px;
+      margin-bottom:15px;
+    }
+
+    footer{
+      background:#222;
+      color:white;
+      text-align:center;
+      padding:25px;
+      font-size:16px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Grădinița „Tărâmul Basmelor”</h1>
+  <p>Un loc magic unde copiii cresc prin joacă, iubire și descoperire ✨</p>
+
+  <a href="#" class="btn">Înscrie-te acum</a>
+</header>
+
+<section>
+  <div class="container about">
+
+    <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=1200&auto=format&fit=crop">
+
+    <div class="about-text">
+      <h2>Despre noi</h2>
+
+      <p>
+        În grădinița noastră, fiecare copil este încurajat să exploreze,
+        să viseze și să își dezvolte creativitatea într-un mediu sigur și plin de căldură.
+      </p>
+
+      <p>
+        Punem accent pe educația prin joc, activități interactive,
+        dezvoltarea emoțională și colaborarea cu părinții.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="activities">
+
+  <div class="container">
+
+    <h2>Activitățile noastre</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>Ateliere creative 🎨</h3>
+        <p>Pictură, modelaj și activități artistice care stimulează imaginația.</p>
+      </div>
+
+      <div class="card">
+        <h3>Jocuri educative 🧩</h3>
+        <p>Învățăm prin joacă folosind metode moderne și interactive.</p>
+      </div>
+
+      <div class="card">
+        <h3>Activități în aer liber 🌳</h3>
+        <p>Mișcare, explorare și distracție în fiecare zi.</p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section class="gallery">
+
+  <div class="container">
+
+    <h2>Galerie foto</h2>
+
+    <div class="gallery-grid">
+
+      <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?q=80&w=1200&auto=format&fit=crop">
+
+      <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=1200&auto=format&fit=crop">
+
+      <img src="https://images.unsplash.com/photo-1513258496099-48168024aec0?q=80&w=1200&auto=format&fit=crop">
+
+    </div>
+
+  </div>
+
+</section>
+
+<section class="contact">
+
+  <div class="container">
+
+    <h2>Contact</h2>
+
+    <p>📍 Constanța, România</p>
+    <p>📞 07xx xxx xxx</p>
+    <p>✉️ contact@taramulbasmelor.ro</p>
+
+    <a href="#" class="btn">Contactează-ne</a>
+
+  </div>
+
+</section>
+
+<footer>
+  © 2026 Grădinița „Tărâmul Basmelor” • Toate drepturile rezervate
+</footer>
+
+</body>
+</html>
